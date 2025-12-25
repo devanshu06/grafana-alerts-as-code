@@ -13,7 +13,7 @@
 
 ## Overview
 
-This repository provides a centralized way to manage Grafana alerting rules using** **[Jsonnet](https://jsonnet.org/) and Grafana Grizzly. All alert rules are defined as code. Alerts in** ****Stage** and** **Prod** environments are maintained consistently with the codebase. The objective is to allow users to review, modify, or create alerts directly via code.
+This repository provides a centralized way to manage Grafana alerting rules using **[Jsonnet](https://jsonnet.org/)** and Grafana Grizzly. All alert rules are defined as code. Alerts in** **Stage** and **Prod** environments are maintained consistently with the codebase. The objective is to allow users to review, modify, or create alerts directly via code.
 
 **How it works:** Alert rules are organized by environment and functional area. Alerts are defined in separate Jsonnet files using a common template and are imported into an environment-specific Jsonnet file.
 
